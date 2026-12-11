@@ -317,13 +317,13 @@ This repository is prepared as an academic Library Management System project.
 
 | Item | Details |
 | --- | --- |
-| Student / Developer | _Add student name_ |
-| Student ID | _Add student ID_ |
-| Course / Program | _Add course or program_ |
-| Institution | _Add institution name_ |
-| Instructor / Adviser | _Add instructor or adviser_ |
-| Academic Year | _Add academic year_ |
-| Repository | [github.com/yadreii/library-management-system](https://github.com/yadreii/library-management-system) |
+| Student / Developer | Sean Andrei V. Makabenta |
+| Student ID | 2024-03371 |
+| Course / Program | BS Information Technology |
+| Institution | Eastern Visayas State University (EVSU) |
+| Instructor / Adviser | OGRIMEN, VIENMAR S. |
+| Academic Year | 2026–2027 |
+| Repository | [https://github.com/yadreii/library-management-system](https://github.com/yadreii/library-management-system) |
 
 ## License
 
